@@ -19,6 +19,9 @@ import luxurymbl from "../assets/images/luxury-mbl.png";
 import pepsimbl from "../assets/images/pepsi-mbl.png";
 import lendandlearnpc from "../assets/images/lendandlearn-pc.png";
 import lendandlearnmbl from "../assets/images/lendandlearn-mbl.png";
+import applhealdphone from "../assets/images/healdphone.jpg";
+import movieposter from "../assets/images/lovebro.jpg";
+import amudhanfoods from "../assets/images/amudhan.jpg";
 import { AiFillBehanceCircle } from "react-icons/ai";
 
 // import { message } from "../constant";
@@ -303,7 +306,8 @@ const Projects = ({ darkMode }) => {
           </div> */}
           <div className="relative  overflow-hidden max-lg:rounded-t-2xl lg:rounded-l-2xl group">
             <img
-              src="src/assets/images/healdphone.jpg"
+              // src="src/assets/images/healdphone.jpg"
+              src={applhealdphone}
               alt="Headphone Design"
               className=" object-cover transition-all duration-300 group-hover:opacity-50"
             />
@@ -324,7 +328,8 @@ const Projects = ({ darkMode }) => {
 
           <div className="relative  overflow-hidden  group">
             <img
-              src="src/assets/images/lovebro.jpg"
+              // src="src/assets/images/lovebro.jpg"
+              src={movieposter}
               alt="Headphone Design"
               className=" object-cover transition-all duration-300 group-hover:opacity-50"
             />
@@ -343,7 +348,8 @@ const Projects = ({ darkMode }) => {
           </div>
           <div className="relative  overflow-hidden max-lg:rounded-b-2xl lg:rounded-r-2xl group">
             <img
-              src="src/assets/images/amudhan.jpg"
+              // src="src/assets/images/amudhan.jpg"
+              src={amudhanfoods}
               className=" object-cover transition-all duration-300 group-hover:opacity-50"
               alt="Headphone Design"
             />
